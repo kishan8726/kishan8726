@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi there, I'm Kishan Kumar Singh 👋
 
-<!--
-**kishan8726/kishan8726** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech Student | AIML Enthusiast | Aspiring Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Pursuing B.Tech in Artificial Intelligence and Machine Learning.
+- 💻 Learning Python and C programming.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🚀 Interested in building real-world projects.
+- 📚 Always learning and improving my coding skills.
+
+### 🛠️ Technical Skills
+
+- Python
+- C
+- Java (Learning)
+- HTML & CSS (Learning)
+
+### 🎯 My Goals
+
+- Improve my programming skills.
+- Build practical projects.
+- Learn AI and Machine Learning.
+- Contribute to open-source projects.
+
+### 📫 Connect With Me
+
+- GitHub: [@kishan8726](https://github.com/kishan8726)
+
+---
+
+⭐ Thanks for visiting my profile!
